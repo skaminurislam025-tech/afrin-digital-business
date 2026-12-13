@@ -39,6 +39,11 @@ section .sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 
 .pv{width:100%;height:220px;object-fit:cover;object-position:top;background:#fff;border:1px solid #e1e7f0;margin-bottom:14px;border-radius:8px}
 .pv.fit{object-fit:contain;object-position:center}
 .alt{background:#fff}
+.upi{align-items:center;text-align:center;gap:10px}
+.upi .qr{width:170px;height:170px;border:1px solid #e1e7f0;border-radius:8px;background:#fff}
+.upi .vpa{font-weight:700;word-break:break-all;color:var(--navy)}
+.upi .btn{border:0;cursor:pointer;width:100%}
+.btn-light{border:1px solid #cfd8ea!important}
 .about{max-width:760px;margin:0 auto;text-align:center;color:var(--muted)}
 .steps .n{width:32px;height:32px;border-radius:50%;background:var(--teal);color:#08233a;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
 .contact{text-align:center}
@@ -53,7 +58,7 @@ footer{background:var(--navy);color:#cfd8ea;text-align:center;padding:20px 5%;fo
 <header>
   <a class="logo" href="#home">AFRIN <span>DIGITAL BUSINESS</span></a>
   <nav>
-    <a href="#home">Home</a><a href="#products">Products</a><a href="#courses">Courses</a><a href="#software">Software</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#home">Home</a><a href="#products">Products</a><a href="#courses">Courses</a><a href="#software">Software</a><a href="#pay">Pay</a><a href="#about">About</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -120,6 +125,19 @@ footer{background:var(--navy);color:#cfd8ea;text-align:center;padding:20px 5%;fo
   </div>
 </section>
 
+<section id="pay">
+  <h2 class="title">Pay by UPI</h2>
+  <p class="sub">First confirm the product and price on WhatsApp. Then pay using either UPI ID below and send the payment screenshot with the product name on WhatsApp. You will receive your file after payment is confirmed.</p>
+  <div class="grid">
+    <div class="card upi"><h3>Google Pay</h3><img class="qr" alt="Google Pay QR code" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPYAAAD2AQAAAADNaUdlAAACUklEQVR4nO2ZS27jQAxEXw8FZNm6QY5C3SzwzdpALjIHCEAtDbRRs2A7s3MyH8RqINxIEBcqUcViUSriXlx/3E3Dd/7f8igALJCkAJzaqPlavD8a3yfyLomqhXNZHbDAAsvHOQC+D/OlbHDuIJ2op0t5ua6wl+Ug+O7FMo77y2sH3ILC2X5uX3T//5Y/9/2llNIBuKxffv+/zC+AYMGvK/a2Xhe0ryaWKvbH4/tE/lxKAZ7CwZ/CF3zZt2spZT0EvvuhjKDXBt5rU3iKkqQJ9HPf2LeyuoXnLFjAdCqlsG8HwPdBKNyCjiuQWg6vjudEm6D+cHnWU1CeVdbxCqgnajsKvruRgBVu4UCHd/5Tj19/FK5wUwM3NQW9yiLPj+9/SOXpuMI7btLtutsU+CWqsvg38tCrepVN0b/7xr4pSOdQnk+9yuJscT4Gvg8iyW8BIMnidkVtDv4M8Xdlw1b1qo53vE+hP9Iou5qCsYJNM7+Qmt3Mj9RMjSqqTFP0LwoG4MjhRa/Kp+gT7L8oXFInRxiSuE3hOfpXTWomJYVstHAztUn4n8zxPO9gUq8aD/VofJ/CL1k4VbkCZCPYRP5NLV1c+v+xiOFz4M/vVDWVs6X+99om8T8o2R7pP1GQFrTXWfgzoObwUgwJZSr/oHBunIGxDs9Sfxia02uTRG1jeM2B3yWlhbZgjK2s/yT+YYzdsbM3+/0jYI765/JIlYJbI0y0vwz8SaFcZzpQp/A/79+fuRREW94AlhrXZaPGw/H9if54h/EJJYVogv4t3/9PH5r/BfgFH6L4zxHVAAAAAElFTkSuQmCC"><div class="vpa" id="vpa-gpay">gpay-11221659085@okbizaxis</div>
+      <button class="btn btn-light copy" type="button" data-copy="gpay-11221659085@okbizaxis">Copy UPI ID</button>
+      <a class="btn btn-teal" href="upi://pay?pa=gpay-11221659085@okbizaxis&pn=AFRIN%20Digital%20Business&cu=INR">Pay with UPI app</a></div>
+    <div class="card upi"><h3>PhonePe</h3><img class="qr" alt="PhonePe QR code" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPYAAAD2AQAAAADNaUdlAAACbElEQVR4nO2ZwY3bMBBFH00BPlJACnApYyAFpKTFlpQOyFK2gACjowEKP4eRNosc7E1ysAhkIMCy/8Gf8vDP/3QS92o93YXhP/5vOHKA7PRSs9MxirLiZ7H+bH6fwE0Spcb77HTokCX5IfjdL7mBZUdOLxWQapayk/34z3/aXovWSwXLP+YEWr4dhN8f4MvL+e26XmpWfcr3/xU+AYJpmaH1L9+/Oj2QIpbn8/u0/thvFzCC/qCtasdCP7MUoiRpAP5uWaKIEquAoo71ohH0BzkdkyMpq+7LqRRpAP4niiaYSoV2m5lgnemgt+t0CH4PSm5yehGlvnc+pfZSR+j/E6WuM9OS5NxSkrOmK3COm+fze4Qv6awqJ82AQcsOsM529iPwe1AhnrFbY9v2UnupMQUO3z9od26SspRjEKjmUfRfNfs+sxxKfY8AY+gnUOotJWhAdrLDcl3nluaD8LuLL9fb3CasY2C3GWiU2iH7Efg9KLn1bfNu4t+xmAW9jND/bn03Pzmy2GaH6gj9j5ws7bYzllOzEz/H4fkH3iZgSWDr5XWC26X2JY2R31XjigivLb+gUfo/PD8WYzfimCRgBP4n4OzWy2vcxP5d05VSWY7v3yL/bj2zaQ5Qanx4+OcfsUtyspsk9uQ4Tv7l1/kbFmMLAOtD6Od7bMeys85tooHJ2wj+/8SSUkoTrJfXdW4sL+F8Jqwfgt+DkltsgS35Qseym3yI/tnPn1Wj7bNqL9FOjOB/PuJtW8vby55i6qH43cOXl4k4/GlpbizX7G2Q+WX7CLC++/8Q1XH0n+zw4eQ2/NsI/Z/+/3/6VPwnIMX5NXphc/QAAAAASUVORK5CYII="><div class="vpa" id="vpa-phonepe">Q787114757@ybl</div>
+      <button class="btn btn-light copy" type="button" data-copy="Q787114757@ybl">Copy UPI ID</button>
+      <a class="btn btn-teal" href="upi://pay?pa=Q787114757@ybl&pn=AFRIN%20Digital%20Business&cu=INR">Pay with UPI app</a></div>
+  </div>
+</section>
+
 <section id="about" class="alt">
   <h2 class="title">About Us</h2>
   <p class="about">AFRIN Digital Business builds Excel invoice and billing systems, stock and purchase sheets, Power BI dashboards and training courses for small shops and businesses in Nandigram and nearby areas. Every tool is made to be simple to use, with setup help on WhatsApp.</p>
@@ -135,5 +153,9 @@ footer{background:var(--navy);color:#cfd8ea;text-align:center;padding:20px 5%;fo
 
 <a class="btn btn-wa float" target="_blank" rel="noopener" href="https://wa.me/919153586513?text=Hello%20AFRIN%20Digital%20Business">WhatsApp</a>
 
+<script>
+document.querySelectorAll(".copy").forEach(function(b){b.addEventListener("click",function(){var t=b.getAttribute("data-copy");function ok(){b.textContent="Copied!";setTimeout(function(){b.textContent="Copy UPI ID"},1800)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){})}else{var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(a)}})});
+</script>
 </body>
 </html>
