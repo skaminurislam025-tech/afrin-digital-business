@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>AFRIN Digital Sales Dashboard – Power BI Template</title>
+<meta name="description" content="Ready Power BI sales dashboard template for shops and small businesses. KPI cards, trends, top products and customers. Order on WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f4f7fa;--card:#fff;--ink:#1f2a44;--mut:#5d6b82;--teal:#2a9db5;--navy:#1f2a44;--orange:#f2a541;--line:#e1e8ee;--wa:#25d366}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1624;--card:#18223a;--ink:#e8eef7;--mut:#9fb0c7;--line:#2a3652}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Arial,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:16px}
+header{background:var(--navy);color:#fff;text-align:center;padding:28px 16px;border-radius:10px}
+header h1{margin:0 0 6px;font-size:26px}
+header p{margin:0;color:#cfe9f0}
+.price{display:inline-block;margin-top:14px;background:var(--orange);color:#1f2a44;font-weight:700;padding:8px 18px;border-radius:24px}
+.price s{opacity:.6;font-weight:400;margin-left:8px}
+.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:8px;margin-top:16px;font-size:17px}
+.btn.alt{background:var(--teal)}
+section{margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+h2{margin:0 0 10px;font-size:20px;color:var(--teal)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+ul{margin:0;padding-left:20px}li{margin:5px 0}
+img.preview{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600}
+footer{text-align:center;color:var(--mut);font-size:13px;margin:22px 0 10px}
+.sticky{position:sticky;bottom:0;padding:10px;text-align:center;background:var(--bg)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>AFRIN Digital Sales Dashboard</h1>
+  <p>Power BI Template – আপনার বিক্রির হিসাব এখন এক পাতায়</p>
+  <!-- দাম বদলাতে চাইলে নিচের দুটো সংখ্যা বদলান -->
+  <div class="price">Launch offer: Rs. 399 <s>Rs. 599</s></div><br>
+  <a class="btn" id="order1" href="#">WhatsApp-এ অর্ডার করুন</a>
+</header>
+
+<section class="card">
+  <h2>Dashboard দেখুন</h2>
+  <!-- নিজের স্ক্রিনশট দিন: ফাইলের নাম images/power-bi-dashboard.png (শুধু নমুনা ডেটার স্ক্রিনশট) -->
+  <img class="preview" src="images/power-bi-dashboard.png" alt="AFRIN Digital Sales Dashboard preview" onerror="this.style.display='none'">
+  <p class="note">ছবির সংখ্যাগুলো নমুনা ডেটার। আপনার নিজের ডেটা বসালে আপনার হিসাব দেখাবে।</p>
+</section>
+
+<section class="card">
+  <h2>এতে কী কী আছে</h2>
+  <div class="grid">
+    <div>
+      <b>KPI কার্ড (৭টা)</b>
+      <ul><li>মোট বিক্রি</li><li>মোট খরচ ও মোট লাভ</li><li>লাভের হার %</li><li>মোট অর্ডার, গড় অর্ডার মূল্য</li><li>মোট পরিমাণ</li></ul>
+    </div>
+    <div>
+      <b>চার্ট</b>
+      <ul><li>মাস ও বছর অনুযায়ী বিক্রির ট্রেন্ড</li><li>ক্যাটাগরি ও পেমেন্ট মোড অনুযায়ী বিক্রি</li><li>অঞ্চল (Region) অনুযায়ী বিক্রি</li><li>সেরা ১০ প্রোডাক্ট ও কাস্টমার</li><li>ক্যাটাগরি অনুযায়ী লাভ (Donut)</li></ul>
+    </div>
+    <div>
+      <b>ফিল্টার</b>
+      <ul><li>মাস</li><li>বছর (২০২৫/২০২৬)</li><li>ক্যাটাগরি</li><li>পেমেন্ট মোড</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>প্যাকেজে যা পাবেন</h2>
+  <ul>
+    <li>Power BI টেমপ্লেট ফাইল (.pbit)</li>
+    <li>নমুনা ডেটা Excel ফাইল (১৫০০ অর্ডার)</li>
+    <li>রঙের Theme ফাইল ও সব DAX measure-এর তালিকা</li>
+    <li>বাংলা ব্যবহারবিধি</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>কাদের জন্য</h2>
+  <ul>
+    <li>দোকানদার ও ছোট ব্যবসায়ী, যাদের হিসাব Excel-এ আছে</li>
+    <li>Power BI শিখছেন এমন ছাত্র ও নতুন Data Analyst</li>
+    <li>Freelancer, যাদের ক্লায়েন্টকে সুন্দর Dashboard দেখাতে হয়</li>
+  </ul>
+  <p class="note">লাগবে: Windows কম্পিউটার আর Power BI Desktop (Microsoft-এর বিনামূল্যের সফটওয়্যার)।</p>
+</section>
+
+<section class="card">
+  <h2>অর্ডার করবেন কীভাবে</h2>
+  <ol>
+    <li>নিচের বাটনে চাপুন, WhatsApp-এ পণ্যের নাম লেখা বার্তা খুলবে।</li>
+    <li>বার্তা পাঠিয়ে UPI-তে পেমেন্ট করুন।</li>
+    <li>পেমেন্টের পর WhatsApp-এ ফাইল পাঠানো হবে।</li>
+  </ol>
+  <a class="btn" id="order2" href="#">WhatsApp-এ অর্ডার করুন</a>
+  <br>
+  <a class="btn alt" id="setup" href="#">নিজের ডেটা বসিয়ে নিতে চাই (Setup সহায়তা)</a>
+</section>
+
+<section class="card">
+  <h2>সাধারণ প্রশ্ন</h2>
+  <details><summary>Power BI কি টাকা দিয়ে কিনতে হবে?</summary><p>না, Power BI Desktop বিনামূল্যে নামানো যায়।</p></details>
+  <details><summary>নিজের ডেটা বসানো যাবে?</summary><p>হ্যাঁ। নমুনা ফাইলের ছকে আপনার ডেটা Excel-এ সাজান, তারপর ফাইলের পথ দিন।</p></details>
+  <details><summary>নতুন ডেটা এলে dashboard কি নিজে আপডেট হয়?</summary><p>Excel ফাইলে ডেটা বদলে Power BI-তে Refresh চাপলেই নতুন ডেটা আসে।</p></details>
+  <details><summary>মোবাইলে চলবে?</summary><p>এটা কম্পিউটারের Power BI Desktop-এর জন্য। মোবাইলে দেখতে চাইলে Power BI Service-এ Publish করতে হবে।</p></details>
+  <details><summary>সমস্যা হলে সাহায্য পাব?</summary><p>হ্যাঁ, WhatsApp-এ স্ক্রিনশট পাঠালে সমাধান দেওয়া হবে।</p></details>
+</section>
+
+<footer>© AFRIN DIGITAL BUSINESS</footer>
+</div>
+
+<div class="sticky"><a class="btn" id="order3" href="#" style="margin:0">WhatsApp-এ অর্ডার করুন</a></div>
+
+<script>
+(function(){
+  var phone="919153586513";
+  function link(text){return "https://wa.me/"+phone+"?text="+encodeURIComponent(text);}
+  var order=link("Hello, I want to order: AFRIN Digital Sales Dashboard (Power BI Template)");
+  ["order1","order2","order3"].forEach(function(id){document.getElementById(id).href=order;});
+  document.getElementById("setup").href=link("Hello, I want: AFRIN Digital Sales Dashboard (Power BI Template) with data setup help");
+})();
+</script>
+</body>
+</html>
